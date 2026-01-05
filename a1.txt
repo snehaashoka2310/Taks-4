@@ -1,6 +1,14 @@
 hello
 <<<<<<< HEAD
+<<<<<<< HEAD
 hi
+=======
+<<<<<<< HEAD
+modify by c4
+=======
+hi
+>>>>>>> feature-1
+>>>>>>> 3a82f66133ea4a2a37a6fdeddb2281e33b602462
 =======
 modify by feature-2
 >>>>>>> feature-2

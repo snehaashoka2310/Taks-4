@@ -1,2 +1,6 @@
 Hello student
+<<<<<<< HEAD
+modify by c4
+=======
 Hi
+>>>>>>> feature-1a
