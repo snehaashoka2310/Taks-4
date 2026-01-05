@@ -1,6 +1,10 @@
 hello
 <<<<<<< HEAD
+<<<<<<< HEAD
 modify by c4
 =======
 hi
 >>>>>>> feature-1
+=======
+modify by feature-2
+>>>>>>> feature-2
